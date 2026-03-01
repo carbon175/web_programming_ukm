@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Extra Work</title>
+</head>
+<body>
+<h1>Biodata Form
+<form action="http://lrgs.ftsm.ukm.my/users/a123456/week3lab/validate_biodata.php" method="post" enctype="multipart/form-data"></h1>
+<hr>
+<form>
+  <table border="1" cellpadding="10">
+    <input type="hidden" name="matricnum" value="a193543">
+    <tr>
+      <td>Name:</td>
+      <td><input type="text" name="name" pattern="[A-Za-z]+" placeholder="Insert your name" autofocus></td>
+    </tr>
+    <tr>
+      <td>Age:</td>
+      <td><input type="number" name="age" min="0" max="100" step="1"></td>
+    </tr>
+    <tr>
+      <td>Sex:</td>
+       <td><label for="male"><input type="radio" id="male" name="sex" value="male" checked="">Male</label>
+          <label for="female"><input type="radio" id="female" name="sex" value="female">Female</label></td>
+    </tr>
+    <tr>
+      <td>Address:</td>
+      <td><textarea name="address" cols="50" rows="5" placeholder="Insert your address"></textarea></td>
+    </tr>
+     <tr>
+      <td>Email:</td>
+      <td><input type="email" pattern=".*@ukm\.edu\.my" name="email" placeholder="Insert your email" autofocus></td>
+    </tr>
+    <tr>
+      <td>Date of Birth:</td>
+      <td><input type="datetime-local" name="dob" placeholder="mm/dd/yyyy"></td>
+    </tr>
+    <tr>
+      <td>Height:</td>
+      <td><input type="range" name="height" id="heightId" min = "100" max = "200" value = "150" oninput="outputId.value = heightId.value" disabled=""><output id="outputId">150</output>cm</td>
+    </tr>
+    <tr>
+      <td>Tel:</td>
+      <td><input type="Tel" name="phone" pattern="(\+?6?0|0060)(\d{2}-\d{7,8})" placeholder="+60##-#######"></td>
+    </tr>
+     <tr>
+      <td>My Favorite Color:</td>
+      <td><input type="Color" name="color" value="#008000"></td>
+    </tr>
+    <tr>
+      <td>Fb/TW/IG:</td>
+      <td><input type="url" name="fbtwig" placeholder="Insert the URL"></td>
+    </tr>
+    <tr>
+      <td>My Face Photo:</td>
+      <td><input type="file" name="photo" accept="image/*"></td>
+    </tr>
+    <tr>
+      <td>My University:</td>
+      <td><select name="university" >
+
+         <option value="UKM" selected>Universiti Kebangsaan Malaysia</option>
+<option value="USM">Universiti Sains Malaysia</option>
+<option value="UM">Universiti Malaya</option>
+<option value="UPM">Universiti Putra Malaysia</option>
+<option value="UTM">Universiti Teknologi Malaysia</option>
+<option value="UiTM"> Universiti Teknologi MARA</option>
+<option value="UIAM">Universiti Islam Antarabangsa Malaysia</option>
+<option value="UUM">Universiti Utara Malaysia</option>
+<option value="UNIMAS">Universiti Malaysia Sarawak</option>
+<option value="UMS">Universiti Malaysia Sabah</option>
+<option value="UPSI">Universiti Pendidikan Sultan Idris</option>
+<option value="UMT">Universiti Malaysia Terengganu</option>
+<option value="UTHM">Universiti Tun Hussein Onn Malaysia</option>
+<option value="UTeM">Universiti Teknikal Malaysia Melaka</option>
+<option value="UMP">Universiti Malaysia Pahang</option>
+<option value="UniMAP">Universiti Malaysia Perlis</option>
+<option value="UniSZA">Sultan Zainal Abidin</option>
+<option value="UMK">Universiti Malaysia Kelantan</option>
+<option value="UPNM">Universiti Pertahanan Nasional Malaysia</option>
+
+      </select></td>
+    </tr>
+  </table>
+<hr>
+<button type="submit" name="biodata_form">Submit My Biodata</button>
+<button type="reset">Reset</button>
+
+</form>
+ 
+</body>
+</html>

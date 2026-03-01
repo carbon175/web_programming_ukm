@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap</title>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  <style>
+  .bg-1 {
+    background-color: #ff9999; 
+    color: #ffffff;
+  }
+  .bg-2 {
+    background-color: #7a5fcb;
+    color: #ffffff;
+  }
+  .bg-3 {
+      background-color: #ffffff; 
+      color: #555555;
+  }
+  .container-fluid {
+    padding-top: 70px;
+    padding-bottom: 70px;
+     padding-left: 50px;
+    padding-right: 50px;
+  }
+   .navbar {
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border: 0;
+    border-radius: 0;
+    margin-bottom: 0;
+    font-size: 14px;
+    letter-spacing: 3px;
+  }
+  .bg-4 {
+    background-color: #2f2f2f;
+    color: #ffffff;
+}
+footer .glyphicon {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #f4511e;
+}
+</style>
+ </head>
+<body id="myPage">
+ <nav class="navbar navbar-default">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="#">Me</a>
+    </div>
+    <div class="collapse navbar-collapse" id="myNavbar">
+      <ul class="nav navbar-nav navbar-right">
+        <li><a href="#hello">Hello</a></li>
+        <li><a href="#who">Who</a></li>
+        <li><a href="#where">Where</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container-fluid bg-1 text-center" id="hello">
+  <h3>Hello</h3>
+  <img src="xxx.jpg" class="img-circle" alt="Bird" style="width: 300px; height: 300px;">
+  <h3>I'm Yan Yu</h3>
+</div>
+ 
+<div class="container-fluid bg-2 text-center"  id="who">
+  <h3>Who Am I?</h3>
+  <div class="row">
+    <div class="col-sm-4">
+      <p>I like to play tetris.</p>
+      <img src="tetris.jpg" alt="Image" style="width: 300px; height: 300px; padding: 20px;">
+    </div>
+    <div class="col-sm-4">
+      <p>I like to play Gomoku.</p>
+      <img src="gomoku.png" alt="Image"style="width: 300px; height: 300px;padding: 20px;">
+    </div>
+    <div class="col-sm-4">
+      <p>I like to play minesweeper.</p>
+      <img src="minesweeper.jpg" alt="Image"style="width: 300px; height: 300px;padding: 20px;">
+    </div>
+    </div>
+</div>
+ 
+<div class="container-fluid bg-3 text-center" id="where">
+  <h3>Where To Find Me?</h3>
+  <p>Click button below to view my Instagram.</p>
+   <a href="https://www.instagram.com/yanyu_175?igsh=M2w1cm9oN3M3Mmp2" class="btn btn-default btn-lg">
+    <span class="glyphicon glyphicon-search"></span> Search
+  </a>
+</div>
+ <div class="container-fluid" style="background-color: #ffedea" id="contact">
+  <h3 class="text-center">Contact Me</h3>
+  <div class="row">
+    <div class="col-sm-5">
+      <p>Contact me and I'll get back to you within 24 hours.</p>
+      <p><span class="glyphicon glyphicon-map-marker"></span> Bangi, Selangor</p>
+      <p><span class="glyphicon glyphicon-phone"></span> +6012 3456789</p>
+      <p><span class="glyphicon glyphicon-envelope"></span> a193543@siswa.ukm.edu.my</p>
+    </div>
+    <div class="col-sm-7">
+      <div class="row">
+        <div class="col-sm-6 form-group">
+          <input class="form-control" id="name" name="name" placeholder="Name" type="text" required>
+        </div>
+        <div class="col-sm-6 form-group">
+          <input class="form-control" id="email" name="email" placeholder="Email" type="email" required>
+        </div>
+      </div>
+      <textarea class="form-control" id="comments" name="comments" placeholder="Comment" rows="5"></textarea><br>
+      <div class="row">
+        <div class="col-sm-12 form-group">
+          <button class="btn btn-default pull-right" type="submit">Send</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<footer class="container-fluid bg4 text-center">
+  <a href="#myPage" title="To Top">
+    <span class="glyphicon glyphicon-chevron-up"></span>
+  </a>
+  <p>Copyright © Your Website 2017</p>
+</footer>
+</body>
+</html>
